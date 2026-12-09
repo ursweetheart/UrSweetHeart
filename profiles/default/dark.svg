@@ -41,7 +41,7 @@
               to { width: 800px; }
             }
             #widget-widget_1796807210548_0 .typewriter-target {
-              animation: typewriter-clip-widget_1796807210548_0-0 1000ms linear 0ms both;
+              animation: typewriter-clip-widget_1796807210548_0-0 2500ms linear 300ms both;
             }
           </style>
         
@@ -74,229 +74,229 @@
             }
             
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-0 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 1000ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 2800ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-1 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 1060ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 2946.6666666666665ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-2 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 1120ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 3093.3333333333335ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-3 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 1180ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 3240ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-4 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 1240ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 3386.6666666666665ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-5 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 1300ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 3533.333333333333ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-6 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 1360ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 3680ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-7 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 1420ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 3826.6666666666665ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-8 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 1480ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 3973.333333333333ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-9 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 1540ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 4120ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-10 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 1600ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 4266.666666666666ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-11 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 1660ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 4413.333333333333ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-12 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 1720ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 4560ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-13 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 1780ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 4706.666666666666ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-14 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 1840ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 4853.333333333333ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-15 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 1900ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 5000ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-16 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 1960ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 5146.666666666666ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-17 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 2020ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 5293.333333333333ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-18 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 2080ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 5440ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-19 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 2140ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 5586.666666666666ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-20 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 2200ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 5733.333333333333ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-21 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 2260ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 5880ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-22 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 2320ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 6026.666666666666ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-23 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 2380ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 6173.333333333333ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-24 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 2440ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 6320ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-25 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 2500ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 6466.666666666666ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-26 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 2560ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 6613.333333333333ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-27 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 2620ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 6760ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-28 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 2680ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 6906.666666666666ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-29 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 2740ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 7053.333333333333ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-30 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 2800ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 7200ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-31 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 2860ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 7346.666666666666ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-32 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 2920ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 7493.333333333333ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-33 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 2980ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 7640ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-34 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 3040ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 7786.666666666666ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-35 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 3100ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 7933.333333333333ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-36 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 3160ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 8080ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-37 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 3220ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 8226.666666666666ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-38 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 3280ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 8373.333333333332ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-39 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 3340ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 8520ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-40 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 3400ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 8666.666666666666ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-41 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 3460ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 8813.333333333332ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-42 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 3520ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 8960ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-43 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 3580ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 9106.666666666666ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-44 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 3640ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 9253.333333333332ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-45 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 3700ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 9400ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-46 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 3760ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 9546.666666666666ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-47 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 3820ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 9693.333333333332ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-48 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 3880ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 9840ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-49 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 3940ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 9986.666666666666ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-50 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 4000ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 10133.333333333332ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-51 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 4060ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 10280ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-52 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 4120ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 10426.666666666666ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-53 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 4180ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 10573.333333333332ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-54 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 4240ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 10720ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-55 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 4300ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 10866.666666666666ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-56 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 4360ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 11013.333333333332ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-57 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 4420ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 11160ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-58 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 4480ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 11306.666666666666ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-59 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 4540ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 11453.333333333332ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-60 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 4600ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 11600ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-61 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 4660ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 11746.666666666666ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-62 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 4720ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 11893.333333333332ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-63 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 4780ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 12040ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-64 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 4840ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 12186.666666666666ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-65 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 4900ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 12333.333333333332ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-66 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 4960ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 12480ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-67 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 5020ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 12626.666666666666ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-68 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 5080ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 12773.333333333332ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-69 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 5140ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 12920ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-70 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 5200ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 13066.666666666666ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-71 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 5260ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 13213.333333333332ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-72 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 5320ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 13360ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-73 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 5380ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 13506.666666666666ms both;
             }
             #widget-widget_1796807210548_1 .typewriter-line-widget_1796807210548_1-0-74 {
-              animation: typewriter-clip-widget_1796807210548_1-0 60ms linear 5440ms both;
+              animation: typewriter-clip-widget_1796807210548_1-0 146.66666666666666ms linear 13653.333333333332ms both;
             }
           </style>
         
@@ -478,43 +478,43 @@
             }
             
             #widget-widget_1796807210548_2 .typewriter-line-widget_1796807210548_2-0-0 {
-              animation: typewriter-clip-widget_1796807210548_2-0 307.6923076923077ms linear 1000ms both;
+              animation: typewriter-clip-widget_1796807210548_2-0 346.15384615384613ms linear 2800ms both;
             }
             #widget-widget_1796807210548_2 .typewriter-line-widget_1796807210548_2-0-1 {
-              animation: typewriter-clip-widget_1796807210548_2-0 307.6923076923077ms linear 1307.6923076923076ms both;
+              animation: typewriter-clip-widget_1796807210548_2-0 346.15384615384613ms linear 3146.153846153846ms both;
             }
             #widget-widget_1796807210548_2 .typewriter-line-widget_1796807210548_2-0-2 {
-              animation: typewriter-clip-widget_1796807210548_2-0 307.6923076923077ms linear 1615.3846153846152ms both;
+              animation: typewriter-clip-widget_1796807210548_2-0 346.15384615384613ms linear 3492.3076923076924ms both;
             }
             #widget-widget_1796807210548_2 .typewriter-line-widget_1796807210548_2-0-3 {
-              animation: typewriter-clip-widget_1796807210548_2-0 307.6923076923077ms linear 1923.076923076923ms both;
+              animation: typewriter-clip-widget_1796807210548_2-0 346.15384615384613ms linear 3838.461538461538ms both;
             }
             #widget-widget_1796807210548_2 .typewriter-line-widget_1796807210548_2-0-4 {
-              animation: typewriter-clip-widget_1796807210548_2-0 307.6923076923077ms linear 2230.7692307692305ms both;
+              animation: typewriter-clip-widget_1796807210548_2-0 346.15384615384613ms linear 4184.615384615385ms both;
             }
             #widget-widget_1796807210548_2 .typewriter-line-widget_1796807210548_2-0-5 {
-              animation: typewriter-clip-widget_1796807210548_2-0 307.6923076923077ms linear 2538.461538461538ms both;
+              animation: typewriter-clip-widget_1796807210548_2-0 346.15384615384613ms linear 4530.7692307692305ms both;
             }
             #widget-widget_1796807210548_2 .typewriter-line-widget_1796807210548_2-0-6 {
-              animation: typewriter-clip-widget_1796807210548_2-0 307.6923076923077ms linear 2846.153846153846ms both;
+              animation: typewriter-clip-widget_1796807210548_2-0 346.15384615384613ms linear 4876.923076923076ms both;
             }
             #widget-widget_1796807210548_2 .typewriter-line-widget_1796807210548_2-0-7 {
-              animation: typewriter-clip-widget_1796807210548_2-0 307.6923076923077ms linear 3153.846153846154ms both;
+              animation: typewriter-clip-widget_1796807210548_2-0 346.15384615384613ms linear 5223.076923076923ms both;
             }
             #widget-widget_1796807210548_2 .typewriter-line-widget_1796807210548_2-0-8 {
-              animation: typewriter-clip-widget_1796807210548_2-0 307.6923076923077ms linear 3461.5384615384614ms both;
+              animation: typewriter-clip-widget_1796807210548_2-0 346.15384615384613ms linear 5569.2307692307695ms both;
             }
             #widget-widget_1796807210548_2 .typewriter-line-widget_1796807210548_2-0-9 {
-              animation: typewriter-clip-widget_1796807210548_2-0 307.6923076923077ms linear 3769.230769230769ms both;
+              animation: typewriter-clip-widget_1796807210548_2-0 346.15384615384613ms linear 5915.384615384615ms both;
             }
             #widget-widget_1796807210548_2 .typewriter-line-widget_1796807210548_2-0-10 {
-              animation: typewriter-clip-widget_1796807210548_2-0 307.6923076923077ms linear 4076.9230769230767ms both;
+              animation: typewriter-clip-widget_1796807210548_2-0 346.15384615384613ms linear 6261.538461538461ms both;
             }
             #widget-widget_1796807210548_2 .typewriter-line-widget_1796807210548_2-0-11 {
-              animation: typewriter-clip-widget_1796807210548_2-0 307.6923076923077ms linear 4384.615384615385ms both;
+              animation: typewriter-clip-widget_1796807210548_2-0 346.15384615384613ms linear 6607.692307692308ms both;
             }
             #widget-widget_1796807210548_2 .typewriter-line-widget_1796807210548_2-0-12 {
-              animation: typewriter-clip-widget_1796807210548_2-0 307.6923076923077ms linear 4692.307692307692ms both;
+              animation: typewriter-clip-widget_1796807210548_2-0 346.15384615384613ms linear 6953.846153846153ms both;
             }
           </style>
         
@@ -567,7 +567,7 @@
               to { width: 536px; }
             }
             #widget-widget_1796807210548_3 .typewriter-target {
-              animation: typewriter-clip-widget_1796807210548_3-0 1200ms linear 5000ms both;
+              animation: typewriter-clip-widget_1796807210548_3-0 1500ms linear 7000ms both;
             }
           </style>
         
@@ -623,7 +623,7 @@
               to { width: 240px; }
             }
             #widget-widget_1796807210548_5 .typewriter-target {
-              animation: typewriter-clip-widget_1796807210548_5-0 1200ms linear 5600ms both;
+              animation: typewriter-clip-widget_1796807210548_5-0 1500ms linear 7600ms both;
             }
           </style>
         
