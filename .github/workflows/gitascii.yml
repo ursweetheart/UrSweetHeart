@@ -3,7 +3,8 @@ name: Update GitAscii
 on:
   workflow_dispatch:
   schedule:
-    - cron: '4 2 * * *'
+    - cron: '4 2 * * *'   # daily full refresh (stats)
+    - cron: '17 * * * *'  # hourly avatar check
 
 permissions:
   contents: write
@@ -17,7 +18,33 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: gitascii
+          path: cfg
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Sync ASCII avatar with profile picture
+        id: avatar
+        run: |
+          pip install -q pillow
+          curl -sSfL -o "$RUNNER_TEMP/avatar" "https://github.com/${{ github.repository_owner }}.png?size=460"
+          python scripts/ascii_avatar.py "$RUNNER_TEMP/avatar" cfg/gitascii.json cfg/gitascii.json
+          cd cfg
+          if git diff --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -qam "Sync ASCII avatar with profile picture [skip ci]"
+            git push -q
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
       - name: Generate and Publish GitAscii SVGs
+        # hourly runs only rebuild when the avatar changed
+        if: steps.avatar.outputs.changed == 'true' || github.event.schedule != '17 * * * *'
         uses: Igorcbraz/GitAscii/action@main
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
