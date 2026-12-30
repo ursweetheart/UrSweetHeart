@@ -11543,7 +11543,7 @@
       "config": {
         "customLocation": "Hanoi, Vietnam",
         "customCompany": "Hanoi Univ. of Transport & Communications",
-        "customLanguages": "Python, SQL, Java, C++, C",
+        "customLanguages": "Python, SQL",
         "customStatus": "Building data pipelines & ETL",
         "customHighlights": "Data Engineer, Spark, Hadoop, Kafka",
         "showStatus": true,
