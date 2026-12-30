@@ -1,5 +1,5 @@
 
-<svg width="800" height="542" viewBox="0 0 800 542" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg width="800" height="402" viewBox="0 0 800 402" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Teko:wght@500;600;700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Fira+Code:wght@300..700&amp;family=Inter+Tight:ital,wght@0,100..900;1,100..900&amp;family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;family=Outfit:wght@100..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;family=Roboto:ital,wght@0,100..900;1,100..900&amp;family=Space+Grotesk:wght@300..700&amp;display=swap');
 
@@ -29,7 +29,7 @@
     }
   </style>
 
-  <rect class="" width="800" height="542" fill="#ffffff" rx="0" />
+  <rect class="" width="800" height="402" fill="#ffffff" rx="0" />
 
   
   
@@ -552,41 +552,7 @@
 <text x="12" y="190" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#9a9a9a">. GitHub: </tspan><tspan fill="#3a3a3a">.......................</tspan><tspan fill="#e5e5e5"> github.com/ursweetheart</tspan></text>
 <text x="12" y="216" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#333333">─</tspan><tspan fill="#ffffff"> GitHub Stats </tspan><tspan fill="#333333">──────────────────────────────────────────</tspan></text>
 <text x="12" y="234" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#9a9a9a">. Repos: </tspan><tspan fill="#3a3a3a">...............</tspan><tspan fill="#ffffff"> 20</tspan><tspan fill="#333333"> | </tspan><tspan fill="#9a9a9a">. Stars: </tspan><tspan fill="#3a3a3a">................</tspan><tspan fill="#ffffff"> 0</tspan></text>
-<text x="12" y="252" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#9a9a9a">. Commits: </tspan><tspan fill="#3a3a3a">............</tspan><tspan fill="#ffffff"> 819</tspan><tspan fill="#333333"> | </tspan><tspan fill="#9a9a9a">. Followers: </tspan><tspan fill="#3a3a3a">............</tspan><tspan fill="#ffffff"> 0</tspan></text>
-          </g>
-        
-  
-    </g>
-  
-
-    <g transform="translate(0, 402)" id="widget-widget_1796807210548_5">
-
-      
-          <style>
-            @keyframes typewriter-clip-widget_1796807210548_5-0 {
-              from { width: 0; }
-              to { width: 800px; }
-            }
-            #widget-widget_1796807210548_5 .typewriter-target {
-              animation: typewriter-clip-widget_1796807210548_5-0 1400ms linear 4300ms both;
-            }
-          </style>
-        
-      
-      <rect class="" x="0" y="0" width="800" height="124" fill="#060606" stroke="#252525" stroke-width="1" rx="0" />
-      
-      
-          <clipPath id="typewriter-clip-widget_1796807210548_5-0">
-            <rect class="typewriter-target" x="0" y="0" width="0" height="124" />
-          </clipPath>
-          <g clip-path="url(#typewriter-clip-widget_1796807210548_5-0)">
-            
-    <text x="24" y="32" font-family="&apos;JetBrains Mono&apos;, monospace" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2">[ DATA ENGINEERING STACK ]</text>
-    <svg width="768" height="64" x="16" y="44" xmlns="http://www.w3.org/2000/svg">
-            <rect width="100%" height="100%" fill="#141414" rx="6" ry="6" stroke="#333" stroke-dasharray="4" />
-            <text x="50%" y="50%" fill="#888888" font-family="monospace" font-size="11" text-anchor="middle" dominant-baseline="middle">Failed to load widget</text>
-          </svg>
-  
+<text x="12" y="252" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#9a9a9a">. Commits: </tspan><tspan fill="#3a3a3a">............</tspan><tspan fill="#ffffff"> 821</tspan><tspan fill="#333333"> | </tspan><tspan fill="#9a9a9a">. Followers: </tspan><tspan fill="#3a3a3a">............</tspan><tspan fill="#ffffff"> 0</tspan></text>
           </g>
         
   
