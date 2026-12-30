@@ -45,6 +45,20 @@ jobs:
       - name: Generate and Publish GitAscii SVGs
         # hourly runs only rebuild when the avatar changed
         if: steps.avatar.outputs.changed == 'true' || github.event.schedule != '17 * * * *'
+        id: build
         uses: Igorcbraz/GitAscii/action@main
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Bust browser cache in README
+        # new ?v= per build so browsers can't keep showing the old image
+        if: steps.build.outcome == 'success'
+        run: |
+          git fetch -q origin gitascii
+          v=$(git rev-parse --short FETCH_HEAD)
+          sed -i -E "s#(profiles/default/(dark|light)\.svg)(\?v=[0-9a-f]+)?#\1?v=$v#g" README.md
+          if ! git diff --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -qam "Refresh profile image version [skip ci]"
+            git push -q
+          fi
