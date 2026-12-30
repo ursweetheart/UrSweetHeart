@@ -50,12 +50,12 @@ jobs:
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
       - name: Bust browser cache in README
-        # new ?v= per build so browsers can't keep showing the old image
+        # pin to the build commit per build so browsers can't keep showing the old image
         if: steps.build.outcome == 'success'
         run: |
           git fetch -q origin gitascii
-          v=$(git rev-parse --short FETCH_HEAD)
-          sed -i -E "s#(profiles/default/(dark|light)\.svg)(\?v=[0-9a-f]+)?#\1?v=$v#g" README.md
+          v=$(git rev-parse FETCH_HEAD)
+          sed -i -E "s#(raw\.githubusercontent\.com/[^/]+/[^/]+/)[^/]+(/profiles/default/(dark|light)\.svg)(\?v=[0-9a-f]+)?#\1$v\2#g" README.md
           if ! git diff --quiet; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
